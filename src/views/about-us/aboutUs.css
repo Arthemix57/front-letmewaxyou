@@ -1,0 +1,75 @@
+.About-Us-Container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.About-Us-Left {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.About-Us-Left-Container {
+    max-height: 100%;
+    width: 100%;
+    display: contents;
+}
+
+.About-Us-Left-Image {
+    max-height: 100%;
+    width: 100%;
+}
+
+.About-Us-Items {
+    flex: 1;
+    overflow-y: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+    background-size: cover;
+    background-image: url('../about-us/aboutus-2.png');
+}
+
+.About-Us-Item {
+    font-weight: normal;
+    white-space: pre-wrap;
+    font-size: 1rem;
+}
+
+.About-Us-Item-Title {
+    font-weight: bold;
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+.background-holder-aboutus {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 800px) {
+    .About-Us-Container {
+        flex-direction: column;
+        overflow: unset;
+    }
+
+    .About-Us-Items {
+        overflow-y: unset;
+        background-size: contain;
+    }
+
+    .About-Us-Left {
+        justify-content: flex-end;
+        height: 50%;
+    }
+
+    .About-Us-Left-Image {
+        max-height: none;
+    }
+}

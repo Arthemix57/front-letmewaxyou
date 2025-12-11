@@ -1,0 +1,147 @@
+.Program-Holder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  overflow-y: auto;
+}
+
+.Program-Items {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  width: 100%;
+}
+
+.Program-Item {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  white-space: pre-wrap;
+  text-align: left;
+  flex: 1;
+}
+
+.SubHolder {
+  flex: 1;
+}
+
+.Program-Item-1 {
+  background-color: #d5c728;
+  color: black;
+  flex: 1;
+}
+
+.Program-Item-2 {
+  background-color: #fb0606;
+  flex: 1;
+}
+
+.Program-Item-Image {
+  height: 100%;
+}
+
+.Program-Item-Title {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  width: 100%;
+  height: 20%;
+}
+
+.Program-Item-SubTitle {
+  font-size: 1.5rem;
+}
+
+.background-holder {
+  width: 100%;
+  height: 100%;
+}
+
+.Program-Background {
+  height: 100%;
+  width: 100%;
+}
+
+.Program-Background-Holder {
+  height: 100%;
+}
+
+/* --- Mode Mobile (max-width: 800px) --- */
+@media (max-width: 800px) {
+  .Program-Holder {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .Program-Items {
+    height: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding-bottom: 10px;
+  }
+
+  .Program-Item-Image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .Program-Item-1 {
+    order: 1;
+  }
+
+  .Program-Item-2 {
+    order: 2;
+  }
+
+  .Program-Background-3 {
+    order: -1;
+    height: auto;
+    width: 100%;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .Program-Background-1,
+  .Program-Background-2 {
+    display: none;
+  }
+
+  .Program-Item-2 {
+    margin-bottom: 3rem;
+  }
+}
+
+/* --- Mode Desktop (min-width: 801px) --- */
+@media (min-width: 801px) {
+  .Program-Items {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+  }
+
+  .Program-Background-3 {
+    order: -1; /* Place l'image en première position */
+  }
+
+  .Program-Item-1 {
+    order: 1; /* Programme en deuxième position */
+  }
+
+  .Program-Item-2 {
+    order: 2; /* Menu en troisième position */
+  }
+}
+
+/* --- Supprime tout espace globalement sauf celui ajouté volontairement --- */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

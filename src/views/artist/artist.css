@@ -1,0 +1,99 @@
+.Artist-Holder {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Artist-Item {
+    width: 100%;
+    border-bottom: 1px solid black;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background: url('../../../public/images/backgrounds/artistes.png');
+}
+
+.Artist-Item-Img-Holder {
+    width: 40vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem;
+}
+
+.Artist-Item-Img-Holder-solo {
+    width: 60vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem;
+}
+
+@media (max-width: 800px) {
+    .Artist-Item {
+        width: 100%;
+        border-bottom: 1px solid black;
+        margin-top: 2rem;
+        padding-bottom: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .Artist-Item-Img-Holder {
+        width: 80vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 1rem;
+    }
+
+    .Artist-Item-Img-Holder-solo {
+        width: 80vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 1rem;
+    }
+
+    .Artist-Item-Description {
+        margin: 2rem;
+        font-size: 1.2rem;
+        white-space: pre-wrap;
+        text-align: left;
+        line-height: 1.2;
+    }
+}
+
+
+.Artist-Item-Img {
+    width: 100%;
+    border-radius: 20%;
+    border: 1px solid black;
+}
+
+.Artist-Item-Body {
+    flex: 1;
+
+}
+
+.Artist-Item-Title {
+    font-weight: bold;
+
+}
+
+.Artist-Item-Link {
+    color: blue;
+    margin: 2rem;
+    text-align: left;
+}
+
+.Artist-Item-Description {
+    margin: 2rem;
+    font-size: 1.4rem;
+    white-space: pre-wrap;
+    text-align: left;
+    color: white;
+}

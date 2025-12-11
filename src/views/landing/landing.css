@@ -1,0 +1,88 @@
+.Landing-Holder {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.Landing-Title {
+  width: 100%;
+  font-weight: bold;
+  font-size: calc(1rem + 4vmin);
+  text-align: center;
+  font-family: zilap, sans-serif;
+}
+.Landing-Date {
+  font-size: calc(1rem + 4vmin);
+}
+.Landing-First-Container {
+  /* height: 60vmin; */
+  display: flex;
+  justify-content: center;
+}
+
+.Landing-Left-Img-Container {
+  height: 100%;
+  width: 20vw;
+}
+
+.Landing-Video-Container {
+  width: 54.5vw;
+}
+
+.Video-Holder {
+  z-index: 1;
+  display: flex;
+  height: 100%;
+  background-color: black;
+}
+
+.Landing-Right-Img-Container {
+  height: 100%;
+  width: 20vw;
+}
+
+.Landing-Margin {
+  width: 1vw;
+}
+
+.Landing-Desc {
+  flex: 1;
+  white-space: pre-wrap;
+  text-align: left;
+  margin: 1rem;
+  font-size: calc(12px + 2vmin);
+}
+
+.Body-text {
+  text-align: center;
+  width: 80%;
+  line-height: 1.3rem;
+  font-size: 1rem;
+  white-space: pre-wrap;
+}
+
+.Landing-Caroussel {
+  flex: 2;
+}
+
+.Landing-Logo-Img {
+  width: 20%;
+}
+
+@media (max-width: 800px) {
+  .Landing-Logo-Img {
+    width: 50%;
+  }
+}
+
+.timer-column {
+  display: flex;
+  flex-direction: column;
+  margin: 0.3rem;
+  font-size: 10vmin;
+}
+
+.timer-def {
+  font-size: 5vmin;
+  color: #e6204b;
+}

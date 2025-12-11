@@ -1,0 +1,39 @@
+.App-Footer {
+  font-size: calc(10px + 2vmin);
+  background-color: black;
+  border-top: 2px solid #a01a15;
+  width: 100%;
+}
+
+.Footer-Icon {
+  width: calc(10px + 2vmin);
+  height: calc(10px + 2vmin);
+  margin-right: 1vmin;
+}
+
+.Footer-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Footer-Items {
+  padding: 1rem 0.5rem;
+  font-weight: bold;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (max-width: 800px) {
+
+  .Footer-Items {
+    padding: 0.2rem 0.5rem;
+  }
+
+  .Footer-Icon-Label {
+    display: none;
+  }
+}
